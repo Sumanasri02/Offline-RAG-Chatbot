@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Chroma DB (vector store)
+chroma_db/
+
+# PDF data folder
+data/
+
+# Environment secrets
+.env
+
+# macOS system files
+.DS_Store
